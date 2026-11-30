@@ -1,5 +1,5 @@
 summary: Portable version of NetBSD make(1)
 webpage: https://www.crufty.net/help/sjg/bmake.html
 version: 20260824
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.0-amd64/releases/download/2026.11.27/bmake-20260824-freebsd-14.0-amd64.release.tar.xz
-bin-sha: 90e48056c22bed30a4f5a7131c531e1ba04d83d0d2612c2b48cd87dae971cc76
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.0-amd64/releases/download/2026.11.30/bmake-20260824-freebsd-14.0-amd64.release.tar.xz
+bin-sha: c1f7622c83eef4345d2e482947349ee43d394f6fb627aae19d73118043de50e5
