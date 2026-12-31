@@ -1,5 +1,5 @@
 summary: A command-line tool to determine file types
 webpage: https://www.darwinsys.com/file
 version: 5.48
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.0-amd64/releases/download/2026.11.30/file-5.48-freebsd-14.0-amd64.release.tar.xz
-bin-sha: cb92880637b6ab0b2e4463d55653865cc94184d6cfa2f8bcffe6c57ebe6bfe5f
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.0-amd64/releases/download/2026.12.31/file-5.48-freebsd-14.0-amd64.release.tar.xz
+bin-sha: cefdb08c3a72dd7d05c0443bab66c838310b8221c81db0c5b6ebfec4a6153ee9
